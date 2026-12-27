@@ -280,10 +280,10 @@ Installed via `make hooks`. Runs on every commit:
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_api"></a> [api](#module\_api) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-api-aws.git | 61e8dd063cd693e3d26978859c3da4c0e6e2f19d |
-| <a name="module_integration"></a> [integration](#module\_integration) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-integration-aws.git | dc3912a79d19796cbfae7ba94ce726b1d3231702 |
-| <a name="module_route"></a> [route](#module\_route) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-route-aws.git | f69353f058af96150a0f07c3423d6f797cf1a4a1 |
-| <a name="module_stage"></a> [stage](#module\_stage) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-stage-aws.git | 381b2bd5d7744996faaffce0e2f48bc48769c7aa |
+| <a name="module_api"></a> [api](#module\_api) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-api-aws.git | v1.0.0 |
+| <a name="module_integration"></a> [integration](#module\_integration) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-integration-aws.git | v1.0.0 |
+| <a name="module_route"></a> [route](#module\_route) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-route-aws.git | v1.0.0 |
+| <a name="module_stage"></a> [stage](#module\_stage) | git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-stage-aws.git | v1.0.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources

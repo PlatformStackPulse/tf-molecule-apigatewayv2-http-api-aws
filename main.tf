@@ -5,7 +5,7 @@ locals {
 
 # HTTP API (v2)
 module "api" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-api-aws.git?ref=61e8dd063cd693e3d26978859c3da4c0e6e2f19d"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-api-aws.git?ref=v1.0.0"
 
   context       = module.this.context
   protocol_type = "HTTP"
@@ -31,7 +31,7 @@ resource "aws_cloudwatch_log_group" "access" {
 
 # Default stage with throttling + JSON access logging
 module "stage" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-stage-aws.git?ref=381b2bd5d7744996faaffce0e2f48bc48769c7aa"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-stage-aws.git?ref=v1.0.0"
 
   context     = module.this.context
   api_id      = module.api.id
@@ -50,7 +50,7 @@ module "stage" {
 # One AWS_PROXY integration per handler
 module "integration" {
   for_each = local.enabled ? var.integrations : {}
-  source   = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-integration-aws.git?ref=dc3912a79d19796cbfae7ba94ce726b1d3231702"
+  source   = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-integration-aws.git?ref=v1.0.0"
 
   context         = module.this.context
   api_id          = module.api.id
@@ -60,7 +60,7 @@ module "integration" {
 # One route per route_key, targeting the integration of its handler
 module "route" {
   for_each = local.enabled ? var.routes : {}
-  source   = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-route-aws.git?ref=f69353f058af96150a0f07c3423d6f797cf1a4a1"
+  source   = "git::https://github.com/PlatformStackPulse/tf-atom-apigatewayv2-route-aws.git?ref=v1.0.0"
 
   context   = module.this.context
   api_id    = module.api.id
